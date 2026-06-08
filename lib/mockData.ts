@@ -1,0 +1,161 @@
+import { Product, Collection, Testimonial } from "../types";
+
+export const mockCollections: Collection[] = [
+  {
+    _id: "col-aura",
+    name: "Aura Collection",
+    slug: "aura-collection",
+    description: "Tradition woven in elegance. Curated sarees and suits featuring fluid drapes and gilded heirloom borders.",
+    coverImage: "/images/sarees-cover.jpg",
+  },
+  {
+    _id: "col-desi-girl",
+    name: "Desi Girl Collection",
+    slug: "desi-girl-collection",
+    description: "Premium embroidered fabrics and luxurious silhouettes crafted for the modern, spirited woman.",
+    coverImage: "/images/suits-cover.jpg",
+  },
+  {
+    _id: "col-wedding",
+    name: "Wedding Edit",
+    slug: "wedding-edit",
+    description: "Exquisite hand-woven couture and bridal ensembles adorned with royal embroidery and timeless heritage.",
+    coverImage: "/images/bridal-saree.png",
+  },
+  {
+    _id: "col-festive",
+    name: "Festive Edit",
+    slug: "festive-edit",
+    description: "Vibrant colors and celebratory motifs crafted in pure silk and organza, perfect for festive soirées.",
+    coverImage: "/images/green-suit.png",
+  },
+  {
+    _id: "col-new-arrivals",
+    name: "New Arrivals",
+    slug: "new-arrivals",
+    description: "The latest creations fresh from our atelier. Explore our newest sarees and suits.",
+    coverImage: "/images/hero-home.jpg",
+  },
+];
+
+export const mockProducts: Product[] = [
+  {
+    _id: "prod-1",
+    name: "The Aura Ivory Georgette Saree",
+    slug: "aura-ivory-georgette-saree",
+    collectionName: "Aura Collection",
+    collectionSlug: "aura-collection",
+    price: 75000,
+    description: "An exquisite ivory georgette saree featuring a gilded heirloom border and a hand-tailored raw silk blouse piece. A statement of pure luxury and timeless grace, designed to drape fluidly around the silhouette.",
+    fabricDetails: "100% Premium Silk Georgette with 24k Champagne Gold Zari borders. Includes 1-meter unstitched raw silk blouse fabric.",
+    images: ["/images/sarees-cover.jpg", "/images/hero-home.jpg"],
+    available: true,
+    featured: true,
+    newArrival: false,
+  },
+  {
+    _id: "prod-2",
+    name: "Desi Girl Royal Mustard Suit",
+    slug: "desi-girl-royal-mustard-suit",
+    collectionName: "Desi Girl Collection",
+    collectionSlug: "desi-girl-collection",
+    price: 48000,
+    description: "A traditional mustard yellow embroidered suit set with delicate hand-stitched detailing. Paired with straight-fit silk pants and a rich dupatta adorned with hand-carved floral motifs.",
+    fabricDetails: "Hand-spun Raw Silk kurta and trousers, with a sheer Georgette dupatta featuring fine Tilla embroidery.",
+    images: ["/images/suits-cover.jpg", "/images/hero-home.jpg"],
+    available: true,
+    featured: true,
+    newArrival: true,
+  },
+  {
+    _id: "prod-3",
+    name: "Crimson Heritage Banarasi Saree",
+    slug: "crimson-heritage-banarasi-saree",
+    collectionName: "Wedding Edit",
+    collectionSlug: "wedding-edit",
+    price: 125000,
+    description: "A stunning crimson red Banarasi silk saree hand-woven in the ancient ghats of Varanasi. Adorned with intricate floral jaal motifs in fine gold zari, representing the peak of Indian bridal heritage.",
+    fabricDetails: "100% Pure Banarasi Katan Silk. Handcrafted using the traditional kadwa weaving technique. Includes custom silk blouse piece.",
+    images: ["/images/bridal-saree.png"],
+    available: true,
+    featured: true,
+    newArrival: true,
+  },
+  {
+    _id: "prod-4",
+    name: "Emerald Royal Anarkali Set",
+    slug: "emerald-royal-anarkali-set",
+    collectionName: "Festive Edit",
+    collectionSlug: "festive-edit",
+    price: 58000,
+    description: "A deep emerald green silk Anarkali suit set with heavy gold zari borders. Features a flattering flared silhouette, hand-embroidered neckline, and is paired with a matching sheer organza dupatta.",
+    fabricDetails: "Premium Chanderi Silk kurta, cotton-silk lining, and silk organza dupatta with hand-sewn Gota Patti borders.",
+    images: ["/images/green-suit.png"],
+    available: true,
+    featured: false,
+    newArrival: true,
+  },
+  {
+    _id: "prod-5",
+    name: "Midnight Blue Tissue Saree",
+    slug: "midnight-blue-tissue-saree",
+    collectionName: "Aura Collection",
+    collectionSlug: "aura-collection",
+    price: 92000,
+    description: "A midnight blue tissue silk saree woven with gold and silver metallic threads, creating a fluid, cosmic sheen under boutique lighting. Modern grace meets traditional weaving.",
+    fabricDetails: "Premium Tissue Silk with metallic threads and handmade gold tassels. Includes coordinated blue silk blouse material.",
+    images: ["/images/hero-home.jpg", "/images/sarees-cover.jpg"],
+    available: true,
+    featured: false,
+    newArrival: false,
+  },
+  {
+    _id: "prod-6",
+    name: "Ivory Floral Embroidered Kurta Set",
+    slug: "ivory-floral-embroidered-kurta-set",
+    collectionName: "Festive Edit",
+    collectionSlug: "festive-edit",
+    price: 38000,
+    description: "An ivory silk kurta set with detailed hand-embroidered pastel floral motifs. Features a scalloped border organza dupatta and straight-fit silk trousers, radiating understated luxury.",
+    fabricDetails: "Pure Mulberry Silk kurta and trousers, with a scalloped Organza dupatta. Embroidered by hand over 40 hours.",
+    images: ["/images/suits-cover.jpg"],
+    available: true,
+    featured: false,
+    newArrival: false,
+  },
+  {
+    _id: "prod-7",
+    name: "Turquoise Brocade Festive Suit",
+    slug: "turquoise-brocade-festive-suit",
+    collectionName: "Festive Edit",
+    collectionSlug: "festive-edit",
+    price: 45000,
+    description: "A brilliant turquoise silk brocade suit set. The kurta features traditional paisley motifs in golden weave, paired with a crimson pink silk dupatta for a striking royal contrast.",
+    fabricDetails: "Premium Banarasi Brocade Kurta, Silk trousers, and pure chiffon dupatta with silk piping.",
+    images: ["/images/hero-home.jpg"],
+    available: false, // Out of Stock demonstration
+    featured: false,
+    newArrival: false,
+  }
+];
+
+export const mockTestimonials: Testimonial[] = [
+  {
+    id: "test-1",
+    quote: "Vastra Vibe is not just clothing; it is a wearable aura. The drape of their georgette saree is absolute perfection. I felt like royalty at my daughter's wedding.",
+    author: "Aishwarya Sen",
+    location: "New Delhi"
+  },
+  {
+    id: "test-2",
+    quote: "The craftsmanship in the Tilla embroidery of the Desi Girl suit is impeccable. The WhatsApp styling service was so personal, guiding me on sizing and styling tips.",
+    author: "Meera Nair",
+    location: "Mumbai"
+  },
+  {
+    id: "test-3",
+    quote: "I ordered the Crimson Banarasi Saree, and it is a masterpiece. The texture of the silk and the sheen of the gold zari are of a level you only find in high couture.",
+    author: "Priya Malhotra",
+    location: "London"
+  }
+];
